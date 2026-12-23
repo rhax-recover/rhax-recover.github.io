@@ -174,7 +174,7 @@ Liens :
 Je développe des interfaces (applications Shiny, packages, boîtes à outils) qui permettent à des utilisateurs extérieurs d'exploiter certains modèles et bases de données hydrologiques de l'équipe.
 
 Liens : 
-<a href="www.linkedin.com/in/gabriel-richard-586291335">
+<a href="https://www.linkedin.com/in/gabriel-richard-586291335">
 <img alt="LinkedIn logo" src="/images/LinkedIn_icon.svg" width="32" height="32"/></a>
 
 
